@@ -26,8 +26,8 @@ gpt-oss-120b-chatbot/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/<your-username>/gpt4o-chatbot.git
-   cd gpt4o-chatbot
+   git clone https://github.com/<your-username>/gpt-oss-120b-chatbot.git
+   cd gpt-oss-120b-chatbot
    ```
 
 2. Create a virtual environment (recommended):
